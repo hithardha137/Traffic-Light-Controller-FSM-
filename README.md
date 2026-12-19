@@ -14,9 +14,9 @@
 
 ### State Transitions
 - `reset == 0` => `S_RESET`
-- `S_RESET` => `S_A_GREEN` (after 10 cycles)
-- `S_0` => `S_A_YELLOW` (after 16 cycles)
-- `S_1` => `S_B_GREEN` (after 6 cycles)
-- `S_2` => `S_B_YELLOW` (after 16 cycles)
-- `S_3` => `S_A_GREEN` (after 6 cycles)
+- `S_RESET` => `S_0` (after 10 cycles)
+- `S_0` => `S_1` (after 16 cycles)
+- `S_1` => `S_2` (after 6 cycles)
+- `S_2` => `S_3` (after 16 cycles)
+- `S_3` => `S_0` (after 6 cycles)
 - <img width="1280" height="720" alt="56374e71-5d34-4725-8f61-4bf17dc52d82" src="https://github.com/user-attachments/assets/6741ee17-01c9-4bf8-9452-94a32d685042" />
